@@ -1,6 +1,11 @@
 # Why learn to code? Why python?
 Programming is a creative skill. You can create things out of thin air. Python is a general purpose language which is both easy to learn and powerful. Python is widely used in Data Science, Machine Learning, Web Development and Automation.
 
+# Session structure
+* (pre-work)
+* dojo / live coding
+* team work
+
 # Course Outline
 * Python language basics. Finding reliable information & using the python documentation.
 * Let's play a game. Building a simple game in python. Breakng down the problem and structuring the solution.
