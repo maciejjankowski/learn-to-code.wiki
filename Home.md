@@ -8,8 +8,8 @@ You can learn the basics of syntax here:
 * [condensed python language guide](https://learnxinyminutes.com/docs/python3/)
 * [python course](https://www.sololearn.com/Course/Python/)
 
-**It is crucial that you start right away!**
-Immediately open [python tutor](http://pythontutor.com/visualize.html#mode=edit) and start coding.
+**It is crucial that you start coding right away!**
+Immediately open [python tutor](http://pythontutor.com/visualize.html#mode=edit) and write some code.
 
 What is important to cover in your first coding attempt:
 * writing expressions and calling built-in functions
