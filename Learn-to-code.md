@@ -1,6 +1,3 @@
-# Why learn to code? Why python?
-Programming is a creative skill. You can create things out of thin air. Python is a general purpose language which is both easy to learn and powerful. Python is widely used in Data Science, Machine Learning, Web Development and Automation.
-
 # Python Basics
 Before you start writing code it is important to learn how to break down problems into the smaller, manageable chunks. We use flowcharts and pseudocode for that.
 * [Flowcharts primer](https://www.youtube.com/watch?v=AlEBMhxreo0) 7:30
