@@ -51,3 +51,6 @@ Example output:
 * There is no such thing as perfect code. Error handling and clean code
 * Planning for uncertainty. 
 * The outside world - databases and using external services.
+
+
+[[What's next]]
