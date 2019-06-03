@@ -17,10 +17,16 @@ Let's write this down using simple words:
 player1
 player2
 
-draw_board
-put_x
-put_o
-check_who_won
+draw board
+draw x
+draw o
+
+where to put x?
+where to put o?
+check who won
+is it game over?
+same symbol (x, o) in one line
+show the winner
 ```
 
 Once we have those terms written down we can use [[flowcharts]] to build the structure.
