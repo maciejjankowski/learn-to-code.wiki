@@ -5,3 +5,16 @@ Before you start writing code it is important to learn how to break down problem
 
 There is an excellent program to create flowcharts just by writing the connections, see for yourself:
 [Chartmage](http://chartmage.com/)
+
+````
+((Start)) ->> draw board
+draw board ->> ask for position X
+ask for position X ->> put X on the board
+put X on the board  ->> ask for position O
+ask for position O ->> put O on the board 
+put O on the board ->> game over?
+game over? - No ->> New round
+game over? - Yes ->> show the winner
+New round ->> draw board
+show the winner ->> ((End))
+````
