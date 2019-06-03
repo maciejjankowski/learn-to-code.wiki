@@ -2,17 +2,9 @@
 ## [[Learn to break down problems]] into small, managable chunks
 ## Structure your solution with [[flowcharts]]
 
-# [[Python syntax]]
+# Learn a bit about [[Python syntax]]
 
-**It is crucial that you start coding right away!**
-Immediately open [python tutor](http://pythontutor.com/visualize.html#mode=edit) and write some code.
-
-What is important to cover in your first coding attempt:
-* writing expressions and calling built-in functions
-* storing information: variables (and types)
-* using basic control statements: if, for
-* get input from user (use `input` function
-* show output to user (`print` is okay for now)
+# [[Write some code]]
 
 First assignments:
 # Hello Python
