@@ -11,7 +11,7 @@ Say, we want to make a tic-tac-toe game, try explaining this to someone who neve
 * What do they do?
 * What do they use?
 
-Let's write this downn using simple words:
+Let's write this down using simple words:
 
 ```
 player1
