@@ -18,3 +18,5 @@ game over? - Yes ->> show the winner
 New round ->> draw board
 show the winner ->> ((End))
 ````
+
+After you have the flow, let's try to write a piece of code using [[Python syntax]]
