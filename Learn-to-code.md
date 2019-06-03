@@ -2,7 +2,7 @@
 ## [[Learn to break down problems]] into small, managable chunks
 ## Structure your solution with [[flowcharts]]
 
-#[[Python syntax]]
+# [[Python syntax]]
 
 **It is crucial that you start coding right away!**
 Immediately open [python tutor](http://pythontutor.com/visualize.html#mode=edit) and write some code.
