@@ -1,8 +1,6 @@
-# Python Basics
-Before you start writing code it is important to learn how to break down problems into the smaller, manageable chunks. We use flowcharts and pseudocode for that.
-* [Flowcharts primer](https://www.youtube.com/watch?v=AlEBMhxreo0) 7:30
-* [Flowcharts and pseudocode](https://www.youtube.com/watch?v=nG_2fCIjK8U) 10:13
-* [Flowcharts if you prefer to read](https://www.codeavengers.com/notes/planning/flowcharts)
+#Before you write your first line of code
+## [[Learn to break down problems]] into small, managable chunks
+## Structure your solution with [[flowcharts]]
 
 You can learn the basics of syntax here:
 * [Very basic python intro in just 30 minutes](https://youtu.be/N4mEzFDjqtA?t=140) - (watch until 32:00, when objects appear)
