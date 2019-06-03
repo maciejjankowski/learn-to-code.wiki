@@ -22,3 +22,5 @@ put_x
 put_o
 check_who_won
 ```
+
+Once we have those terms written down we can use [[flowcharts]] to build the structure.
