@@ -2,10 +2,7 @@
 ## [[Learn to break down problems]] into small, managable chunks
 ## Structure your solution with [[flowcharts]]
 
-You can learn the basics of syntax here:
-* [Very basic python intro in just 30 minutes](https://youtu.be/N4mEzFDjqtA?t=140) - (watch until 32:00, when objects appear)
-* [condensed python language guide](https://learnxinyminutes.com/docs/python3/)
-* [python course](https://www.sololearn.com/Course/Python/)
+#[[Python syntax]]
 
 **It is crucial that you start coding right away!**
 Immediately open [python tutor](http://pythontutor.com/visualize.html#mode=edit) and write some code.
