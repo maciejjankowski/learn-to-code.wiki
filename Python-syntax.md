@@ -42,3 +42,5 @@ def no_moves_left():
 def row_of_3():
   pass
 ````
+
+After we have all the pieces we should [[Code the functions]]
