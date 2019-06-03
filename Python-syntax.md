@@ -25,14 +25,20 @@ def put_X_on_the_board(position):
   pass
 
 def is_game_over():
-  if 1:
-    return true
-  else:
-    return false
+#  if no_moves_left() or row_of_3():
+#    return true
+#  else:
+    return False
 
 def new_round():
   pass
 
 def show_winner():
+  pass
+
+def no_moves_left():
+  return False
+
+def row_of_3():
   pass
 ````
