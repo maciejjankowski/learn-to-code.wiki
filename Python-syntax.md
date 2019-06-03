@@ -7,3 +7,32 @@ After reading this you should know about:
 * statements
 * expressions
 * if, for, while
+
+For now I will use the code we written using [[Flowcharts]] and translate it into python:
+
+````python
+player1_name = ""
+player2_name = ""
+
+def draw_board():
+  pass
+
+def ask_for_position_X():
+  # return position
+  pass 
+
+def put_X_on_the_board(position):
+  pass
+
+def is_game_over():
+  if 1:
+    return true
+  else:
+    return false
+
+def new_round():
+  pass
+
+def show_winner():
+  pass
+````
