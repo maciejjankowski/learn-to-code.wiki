@@ -14,6 +14,13 @@ You can see:
 * value of each cell, separated by pipe symbol
 * separating horizontal line
 
+What our code should do:
+* prepare text for every data line
+* prepare text for separator line
+* display prepared text on the screen
+
+
+
 Now, in the first lines we should have:
 ````python
 def draw_board(cells):
