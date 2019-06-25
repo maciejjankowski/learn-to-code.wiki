@@ -21,7 +21,7 @@ def draw_board(cells):
   line_separator = "--+--+--"
   line_1 = cells[0] + " | " + cells[1] + " | " + cells[2]
   line_2 = cells[3] + " | " + cells[4] + " | " + cells[5]
-  line_3 = cells[0] + " | " + cells[1] + " | " + cells[2]
+  line_3 = cells[6] + " | " + cells[7] + " | " + cells[8]
   # print output data
   print(line_1)
   print(line_separator)
