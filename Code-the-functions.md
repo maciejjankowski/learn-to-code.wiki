@@ -18,6 +18,7 @@ Now, in the first lines we should have:
 ````python
 line_1 = cell_1 + " | " + cell_2 + " | " + cell_3
 line_2 = "--+--+--"
-# and so on
 ````
 
+## and so on
+So you basically repeat the steps of breaking down the tasks until you know how to do them. That's the magic behind writing code :)
