@@ -16,9 +16,19 @@ You can see:
 
 Now, in the first lines we should have:
 ````python
-def draw_board(board_data):
-  line_1 = cell_1 + " | " + cell_2 + " | " + cell_3
-  line_2 = "--+--+--"
+def draw_board(cells):
+  # prepare output data
+  line_separator = "--+--+--"
+  line_1 = cells[0] + " | " + cells[1] + " | " + cells[2]
+  line_2 = cells[3] + " | " + cells[4] + " | " + cells[5]
+  line_3 = cells[0] + " | " + cells[1] + " | " + cells[2]
+  # print output data
+  print(line_1)
+  print(line_separator)
+  print(line_2)
+  print(line_separator)
+  print(line_3)
+
 ````
 
 ## and so on
