@@ -15,7 +15,7 @@
 * [work with text files / CSV / Excel](https://docs.python.org/3/library/csv.html#csv.reader)
 * [SQL - language for querying data](https://sqlzoo.net/) [Using postgreSQL in python](http://initd.org/psycopg/docs/usage.html)
 * [HTML / Flask web server](http://flask.pocoo.org/)
-* [use external API (JSON) with requests module](https://2.python-requests.org/en/master/)
+* [use external API (JSON) with requests module](https://3.python-requests.org/)
 
 # further learning
 * [Think python](https://greenteapress.com/wp/think-python/)
