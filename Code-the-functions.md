@@ -16,8 +16,9 @@ You can see:
 
 Now, in the first lines we should have:
 ````python
-line_1 = cell_1 + " | " + cell_2 + " | " + cell_3
-line_2 = "--+--+--"
+def draw_board(board_data):
+  line_1 = cell_1 + " | " + cell_2 + " | " + cell_3
+  line_2 = "--+--+--"
 ````
 
 ## and so on
