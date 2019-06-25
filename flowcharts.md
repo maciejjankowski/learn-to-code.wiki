@@ -4,7 +4,7 @@ Before you start writing code it is important to learn how to break down problem
 * [Flowcharts if you prefer to read](https://www.codeavengers.com/notes/planning/flowcharts)
 
 There is an excellent program to create flowcharts just by writing the connections, see for yourself:
-[Chartmage](http://chartmage.com/)
+[Chartmage](http://chartmage.com/), just paste the code below into chartmage and see the result
 
 ````
 ((Start)) ->> draw board
