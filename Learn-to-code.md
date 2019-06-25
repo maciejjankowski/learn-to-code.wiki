@@ -21,4 +21,4 @@
 * The outside world - databases and using external services.
 
 
-# [[What's next >> ]]
+# [[What's next]]
