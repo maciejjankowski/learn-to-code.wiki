@@ -34,3 +34,14 @@ Some people live by doing services (hairdressers, barbers, etc.) and they want t
 * how to accesss external API
 ### User stories
 * I want the system to send reminders to my clients based on meetings I have in my calendar (their number will be in the notes field)
+
+
+# PRoject4: Focus day helper
+### User stories
+* as a user I want to be able to propose a topic and it's length (15, 30, 45, 60 minutes) to the topics pool
+* as a user I want to to able to view a list of topics in the pool as well as in two or more groups (column view)
+* as a user I want to to able to vote on the topics I'm most interested in (as many as I want)
+* as an admin I want to be able to assign a project to a group (column)
+* as an admin I want to to able to sort the list of topics within 2 groups (each group has it's own list)
+
+
