@@ -45,3 +45,11 @@ Some people live by doing services (hairdressers, barbers, etc.) and they want t
 * as an admin I want to to able to sort the list of topics within 2 groups (each group has it's own list)
 
 
+# Project 5: Youtube DJ
+### user stories
+* I want to be able to load two music videos and play them simulataneuosly
+* I want to be able to cross fade the volume between the two
+
+# iMessage stickers - create iphone app with iMessage stickers
+
+# Game of life on launchpad
