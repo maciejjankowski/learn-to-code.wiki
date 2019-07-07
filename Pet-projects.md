@@ -47,9 +47,28 @@ Some people live by doing services (hairdressers, barbers, etc.) and they want t
 
 # Project 5: Youtube DJ
 ### user stories
-* I want to be able to load two music videos and play them simulataneuosly
+* I want to be able to load two music videos and play them simulataneuosly as "deck A" and "deck B" 
+* I want to be able to maintain a pool of favorite videos to play next, assigned to either "deck A" and "deck B"
 * I want to be able to cross fade the volume between the two
+* I want to be able to adjust playing speed of the videos
 
-# iMessage stickers - create iphone app with iMessage stickers
+
+
+# Project 6: iMessage stickers
+* create iphone "app" with iMessage stickers (Apple OS X only)
+
 
 # Game of life on launchpad
+* implement game of life using launchpad as display device
+* design the architecture for view interchangability, i.e. if we decide to switch the display device
+
+# Recurring Checklist
+## User stories
+* I want to add items to the list and mark how often they should be ticked off and their priority
+* I want to view the list of items to be checked based on frequency, urgency and how long that item was not checked
+
+# drip email marketing tool
+## Description
+Tell stories over email - prepare episodes and send them at time intervals to your mailing list.
+
+[drip email project description](https://github.com/maciejjankowski/drip-email)
