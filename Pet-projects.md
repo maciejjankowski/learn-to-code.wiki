@@ -21,9 +21,10 @@ Write an application which will help us do more effective retros. We need abilit
 * As a user I want to see a list of issues from the previous retro and mark them as either "still needs fixing" or "fixed").
 * as a user I want to add new issues in columns: start doing, stop doing, continue doing during the collection phase
 * as a user I want to be able to vote on issues after the collection phase
+* I want to be able to add notes to retro item
 
 
-## Project3: SMS/voice call reminders for meetings
+## Project3: SMS/voice call reminders for meetings/calendar
 ### Overview
 Some people live by doing services (hairdressers, barbers, etc.) and they want their clients to turn up. It would be nice to help them by sending SMS reminders to their clients
 ### Tech
@@ -36,7 +37,7 @@ Some people live by doing services (hairdressers, barbers, etc.) and they want t
 * I want the system to send reminders to my clients based on meetings I have in my calendar (their number will be in the notes field)
 
 
-# PRoject4: Focus day helper
+## PRoject4: Focus day helper
 ### User stories
 * as a user I want to be able to propose a topic and it's length (15, 30, 45, 60 minutes) to the topics pool
 * as a user I want to to able to view a list of topics in the pool as well as in two or more groups (column view)
@@ -45,30 +46,49 @@ Some people live by doing services (hairdressers, barbers, etc.) and they want t
 * as an admin I want to to able to sort the list of topics within 2 groups (each group has it's own list)
 
 
-# Project 5: Youtube DJ
+## Project 5: Youtube DJ
 ### user stories
 * I want to be able to load two music videos and play them simulataneuosly as "deck A" and "deck B" 
 * I want to be able to maintain a pool of favorite videos to play next, assigned to either "deck A" and "deck B"
 * I want to be able to cross fade the volume between the two
 * I want to be able to adjust playing speed of the videos
 
+## Project 6: iMessage stickers
+* create iphone "app" with warsaw-themed iMessage stickers (Apple OS X only)
 
-
-# Project 6: iMessage stickers
-* create iphone "app" with iMessage stickers (Apple OS X only)
-
-
-# Game of life on launchpad
+## Game of life on launchpad
 * implement game of life using launchpad as display device
 * design the architecture for view interchangability, i.e. if we decide to switch the display device
 
-# Recurring Checklist
-## User stories
+## Recurring Checklist
+### Description
+There are activities which should happen regularly.
+### User stories
 * I want to add items to the list and mark how often they should be ticked off and their priority
 * I want to view the list of items to be checked based on frequency, urgency and how long that item was not checked
 
-# drip email marketing tool
-## Description
+## drip email marketing tool
+### Description
 Tell stories over email - prepare episodes and send them at time intervals to your mailing list.
 
 [drip email project description](https://github.com/maciejjankowski/drip-email)
+
+## codecool coding dashboard
+### Description
+This a dashboard which we can display on the projector.
+
+It should contain:
+* github statistics for every registered team
+* list of workshops happening within next 2 weeks
+* list of taken and free PA and consultations slots based on calendar
+* successes: Passed PA, GO, Jobs
+
+### User stories
+* I want be able to see daily/weekly progress and volume of commits in all teams (overview)
+* I want to be able to see which workshops are happening in current and following weeks 
+* I want to see who booked PA, consultations and trial interviews
+* I want to be able to see how many consultation and PA slots are left
+
+## Face recognition and automatic attendance list
+### Description
+Recognize all people entering codecool and track their entry time using RaspberryPI & camera
