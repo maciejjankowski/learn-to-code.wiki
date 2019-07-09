@@ -93,7 +93,7 @@ It should contain:
 ### Description
 Recognize all people entering codecool and track their entry time using RaspberryPI & camera
 
-## Capture the flag grading app
+## "Capture the flag" grading app
 ### Description
 There is an upcoming coding competition, where students are given a set of coding challenges to use as many technologies as possible. For this to be fair there is a need to track the completion of subsequent challenges.
 
@@ -121,8 +121,6 @@ A simplified clone of kahoot quiz. It does not need a fancy editor, because it w
 * I want to be able to set time limit for questions
 * Each question has either textual (markdown text or code snippet) or image as a question
 * Each answer can be either textual or an image
-
-
 
 ## Video learning platform
 ### Description
