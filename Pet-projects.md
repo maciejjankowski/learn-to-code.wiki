@@ -37,7 +37,7 @@ Some people live by doing services (hairdressers, barbers, etc.) and they want t
 * I want the system to send reminders to my clients based on meetings I have in my calendar (their number will be in the notes field)
 
 
-## PRoject4: Focus day helper
+## Project4: Focus day helper
 ### User stories
 * as a user I want to be able to propose a topic and it's length (15, 30, 45, 60 minutes) to the topics pool
 * as a user I want to to able to view a list of topics in the pool as well as in two or more groups (column view)
@@ -92,3 +92,43 @@ It should contain:
 ## Face recognition and automatic attendance list
 ### Description
 Recognize all people entering codecool and track their entry time using RaspberryPI & camera
+
+## Capture the flag grading app
+### Description
+There is an upcoming coding competition, where students are given a set of coding challenges to use as many technologies as possible. For this to be fair there is a need to track the completion of subsequent challenges.
+
+The key components of the system are:
+* leaderboard, showing points achieved and participant's level
+* registration, where participants provide their name, and a link to their application
+* admin part, allowing to start and stop the competition. Stop automatically shows the winner.
+* tracking how much time was spent per user and their assignment
+* monitoring task completion with API calls
+
+### Monitoring
+* Monitoring/time tracking is done by the background task
+  * each registered application is being pinged with HTTP requests
+  * each assignment/challenge has a set of URLs which are being used to test if the assignment has been implemented
+  * each test should send a JSON message and should receive JSON response in the expected format
+
+
+## Simple online quiz
+### Description
+A simplified clone of kahoot quiz. It does not need a fancy editor, because it will be for internal use.
+### User stories & requirements
+* I want to be able to create online quiz containing single choice questions
+* I want to be able to start quiz for multiple participants
+* I want to be able to see the summary/leaderboard
+* I want to be able to set time limit for questions
+* Each question has either textual (markdown text or code snippet) or image as a question
+* Each answer can be either textual or an image
+
+
+
+## Video learning platform
+### Description
+Simple video learning view. It consists of several elements:
+* embedded video player (youtube)
+* Content Area which shows:
+  * pieces of text or code snippets based on video position
+  * links to kahoot quiz or simple online quiz
+* Summary Area which appears after the video finishes playing, containing links to external resources with their description
