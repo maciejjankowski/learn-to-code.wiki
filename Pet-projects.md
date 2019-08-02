@@ -1,5 +1,9 @@
 # Pet projects list
 
+## czy zdążę na pociąg Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu numeru pociągu z biletu z maila. Albo z wpisanej stacji. Powiadomienia SMS albo push notifications
+
+## embeddable lunch menu with notifications and emails 
+
 ## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard)
 ### Difficulty & Time involvement
 4/5, 2 weeks. 2 APIs to use, RaspberryPI configuration. 
