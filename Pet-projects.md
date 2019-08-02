@@ -1,4 +1,8 @@
 # Pet projects list
+
+Those projects should take from 1 to 4 weeks.
+If you're looking for something simpler try [[Introductory coding assignments]]
+
 ## [[HR buddy]]
 Aplikacja do zarządzania procesem rekrutacji dla MSP
 
@@ -28,24 +32,9 @@ It should contain:
 * I want to be able to schedule a trial interview or a consultation with any mentor
 * I want the dashboard to adaptively change information displayed
   * In the morning until 9:00-10:00 it should display the time remaining until 10:00
-* It should display the upcoming workshop
-* It should run on raspberry pi with chrome [kiosk mode](https://stackoverflow.com/questions/39068389/opening-chrome-browser-in-full-window-or-kiosk-mode-on-windows-7) and [on-screen keyboard](https://chrome.google.com/webstore/detail/google-input-tools/mclkkofklkfljcocdinagocijmpgbhab)
+* It should display the upcoming workshops
+* [optional] It should run on raspberry pi with chrome [kiosk mode](https://stackoverflow.com/questions/39068389/opening-chrome-browser-in-full-window-or-kiosk-mode-on-windows-7) and [on-screen keyboard](https://chrome.google.com/webstore/detail/google-input-tools/mclkkofklkfljcocdinagocijmpgbhab)
 
-## Project1: Import tasks from google spreadsheet to Trello
-### Overview
-We have a spreadsheet which we need to transfer to trello tasks. Please save us from clicking :)
-### Difficulty & Time involvement
-1/5, 1-2 days. 1 APIs to use. 
-### Tech
-* python
-* http
-* API
-### You will learn
-* how to accesss external API
-* google spreadsheets API
-* trello API
-### User stories
-* I want to be able to convert my spreadsheet to trello tasks. This is one-time job, but we might want to import more such lists in the future
 
 ## Project2: Retro tool
 ### Overview
