@@ -1,6 +1,6 @@
 # Overview
-2 hours home-prep
-2-3 hours on-site
+* 2 hours home-prep
+* 2-3 hours on-site
 
 
 # Zasady
