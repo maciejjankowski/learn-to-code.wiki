@@ -1,8 +1,12 @@
 # Pet projects list
+## [[HR buddy]]
+Aplikacja do zarządzania procesem rekrutacji dla MSP
 
-## czy zdążę na pociąg Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu numeru pociągu z biletu z maila. Albo z wpisanej stacji. Powiadomienia SMS albo push notifications
+## czy zdążę na pociąg S
+prawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu numeru pociągu z biletu z maila. Albo z wpisanej stacji. Powiadomienia SMS albo push notifications
 
-## embeddable lunch menu with notifications and emails 
+## lunch menu
+embeddable lunch menu with notifications and emails 
 
 ## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard)
 ### Difficulty & Time involvement
