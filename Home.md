@@ -5,3 +5,5 @@ Read on: [[Learn to code]] or if you prefer human-to-human interaction, particip
 
 Later check [[Introductory coding assignments]]
 and move to [[Pet projects]]
+
+## [[Javascript]]
