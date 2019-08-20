@@ -17,37 +17,12 @@ embeddable lunch menu with notifications and emails
 ## Project2: [Retro tool](https://github.com/maciejjankowski/retro-tool)
 
 
-## Project3: SMS/voice call reminders for meetings/calendar
-### Overview
-Some people live by doing services (hairdressers, barbers, etc.) and they want their clients to turn up. It would be nice to help them by sending SMS reminders to their clients
-### Difficulty & Time involvement
-3/5, 1 week. 1 APIs to use, user login, 2-3 simple views.
-### Tech
-* python or java
-* http
-* API
-### You will learn
-* how to accesss external API
-### User stories
-* I want the system to send reminders to my clients based on meetings I have in my calendar (their number will be in the notes field)
+## Project3: [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 
 
 ## Project4: [Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
 
-
-## Project 5: Youtube DJ
-### Difficulty & Time involvement
-4/5, 1 weeks. 1 APIs to use, intermediate JS required.
-### user stories
-* I want to be able to load two music videos and play them simulataneuosly as "deck A" and "deck B" 
-* I want to be able to maintain a pool of favorite videos to play next, assigned to either "deck A" and "deck B"
-* I want to be able to cross fade the volume between the two
-* I want to be able to adjust playing speed of the videos
-
-## Project 6: iMessage stickers
-### Difficulty & Time involvement
-1/5, 2-3 days. Learning new environment (OSX).
-* create iphone "app" with warsaw-themed iMessage stickers (Apple OS X only)
+## Project 5: [Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
 
 ## Game of life on launchpad
 ### Difficulty & Time involvement
@@ -55,29 +30,15 @@ Some people live by doing services (hairdressers, barbers, etc.) and they want t
 * implement game of life using launchpad as display device
 * design the architecture for view interchangability, i.e. if we decide to switch the display device
 
-## Recurring Checklist
-### Difficulty & Time involvement
-2/5, 1 week1. Single page app. Easy interface
-### Description
-There are activities which should happen regularly.
-### User stories
-* I want to add items to the list and mark how often they should be ticked off and their priority
-* I want to view the list of items to be checked based on frequency, urgency and how long that item was not checked
+## [Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
 
-## drip email marketing tool
+
+## [drip email marketing tool](https://github.com/maciejjankowski/drip-email)
 ### Difficulty & Time involvement
 5/5, 2 weeks. 1 API to use, extensive architecture required, multiple libraries and components to be used.
 ### Description
 Tell stories over email - prepare episodes and send them at time intervals to your mailing list.
 
-[drip email project description](https://github.com/maciejjankowski/drip-email)
-
-
-## Face recognition and automatic attendance list
-### Difficulty & Time involvement
-Unknown. 1 API to use, new concepts to be learned.
-### Description
-Recognize all people entering codecool and track their entry time using RaspberryPI & camera
 
 ## "Capture the flag" grading app
 ### Difficulty & Time involvement
