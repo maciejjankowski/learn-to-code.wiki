@@ -6,10 +6,10 @@ If you're looking for something simpler try [[Introductory coding assignments]]
 ## [[HR buddy]]
 Aplikacja do zarządzania procesem rekrutacji dla MSP
 
-## czy zdążę na pociąg S
-prawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu numeru pociągu z biletu z maila. Albo z wpisanej stacji. Powiadomienia SMS albo push notifications
+## [czy zdążę na pociąg](https://github.com/maciejjankowski/czy-zdaze-na-pociag)
+Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu z biletu np. z maila albo z wpisanej stacji. Powiadomienia SMS albo push notifications
 
-## lunch menu
+## [lunch menu](https://github.com/maciejjankowski/wordpress-lunch-menu)
 embeddable lunch menu with notifications and emails 
 
 ## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard)
