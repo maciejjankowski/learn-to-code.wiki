@@ -56,4 +56,4 @@ A simplified clone of kahoot quiz. It does not need a fancy editor, because it w
 ### Description
 Simple video learning view. List of courses and lessons. Each lesson contains a Video player + piece of code or piece of text to read. 
 
-[Even MORE EXTRA PROJECTS from oferia.pl](https://github.com/maciejjankowski/2019/wiki/Pet-projects)
+# [Even MORE EXTRA PROJECTS from oferia.pl](https://github.com/maciejjankowski/2019/wiki/Pet-projects)
