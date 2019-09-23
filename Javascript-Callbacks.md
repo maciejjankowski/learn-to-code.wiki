@@ -17,3 +17,6 @@ setTimeout(function() {
 ````
 
 https://jsbin.com/howuqem/edit?html,js,console,output
+
+
+* [read more about callbacks and async/await](https://www.freecodecamp.org/news/javascript-from-callbacks-to-async-await-1cc090ddad99/)
