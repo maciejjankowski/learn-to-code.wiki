@@ -20,3 +20,4 @@ https://jsbin.com/howuqem/edit?html,js,console,output
 
 
 * [read more about callbacks and async/await](https://www.freecodecamp.org/news/javascript-from-callbacks-to-async-await-1cc090ddad99/)
+* [and more](https://medium.com/front-end-weekly/callbacks-promises-and-async-await-ad4756e01d90)
