@@ -3,6 +3,13 @@
 Those projects should take from 1 to 4 weeks.
 If you're looking for something simpler try [[Introductory coding assignments]]
 
+## [Freelance gig scraper and bargain hunter](https://github.com/maciejjankowski/giga-hunter)
+Aplikacja do pobierania danych z internetów, która monitoruje serwisy dla freelancerów w poszukiwaniu ciekawych ofert
+* możliwość zapisywania ofert z różnych serwisów
+* możliwość konfigurowania nowych serwisów do pobierania danych
+* obsługa facebook groups
+* serwisy: oferia, olx, facebook groups, facebook marketplace
+
 ## [[HR buddy]]
 Aplikacja do zarządzania procesem rekrutacji dla MSP
 
