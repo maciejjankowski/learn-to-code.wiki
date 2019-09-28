@@ -3,7 +3,7 @@
 Those projects should take from 1 to 4 weeks.
 If you're looking for something simpler try [[Introductory coding assignments]]
 
-## [MoCH ERP](https://github.com/maciejjankowski/moch-erp)
+## [MoCH ERP](https://github.com/maciejjankowski/mocherp)
 System wspomagający sprzedaż w platformach multi-ikomers.
 * integracja z allegro, etsy, shoplo - o bsługa zamówień w jednym miejscu
 * mailowanie o statusach zamówień
