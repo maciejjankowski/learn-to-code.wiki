@@ -3,6 +3,13 @@
 Those projects should take from 1 to 4 weeks.
 If you're looking for something simpler try [[Introductory coding assignments]]
 
+## [MoCH ERP](https://github.com/maciejjankowski/moch-erp)
+System wspomagający sprzedaż w platformach multi-ikomers.
+* integracja z allegro, etsy, shoplo - o bsługa zamówień w jednym miejscu
+* mailowanie o statusach zamówień
+* panel dostawcy: pobieranie zamówień do wykonania
+* panel klienta: podgląd statusu zamówienia
+
 ## [Freelance gig scraper and bargain hunter](https://github.com/maciejjankowski/giga-hunter)
 Aplikacja do pobierania danych z internetów, która monitoruje serwisy dla freelancerów w poszukiwaniu ciekawych ofert
 * możliwość zapisywania ofert z różnych serwisów
