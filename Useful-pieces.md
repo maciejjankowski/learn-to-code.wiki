@@ -5,9 +5,11 @@
 
 # Sending emails
 * This might sound complex, but in fact it can be done with a simple API. [Sendgrid](https://sendgrid.com/)
+* just google `sendgrid python api example`
 
 # Sending SMS
 * Same as above - just use an API [SMSApi](https://www.smsapi.pl/)
+* examples here: https://github.com/smsapi/smsapi-python-client
 
 # Creating HTML files
 * easiest way is to use Markdown format and convert it to HTML. This way you get basic functionality yet don't have to learn HTML
