@@ -1,4 +1,4 @@
-Concepts:
+# API crash course
 
 ## Getting data
 * visit http://api.nbp.pl/api/exchangerates/rates/c/usd/last/10/?format=json 
@@ -11,10 +11,17 @@ response = requests.get('http://api.nbp.pl/api/exchangerates/rates/c/usd/last/10
 print(response.text)
 ````
 
-* you can transform this data to python object using json.parse (this is called deserialization) 
+* you can transform this data to python object using json.loads (this is called deserialization) 
 ````py
 import json
 responseDict = json.loads(response.text)
 print(responseDict['currency']) # now it's a python dictionary
 ````
 
+* you can transform python object into json with json.dumps (this is called serialization)
+````py
+import json
+import requests
+mydata = {"Ala" : "Makota"}
+response = requests.post(url, mydata) # send Ala to the server
+````
