@@ -7,7 +7,7 @@ If you're looking for something simpler try [[Introductory coding assignments]]
 * You should already know how to code and how to structure your application
 * You will get mentors assistance
 * Most of the stuff is much easier than it seems and has been done before
-* You will find [[Useful pieces]]
+* You will find [[Useful pieces]] here
 
 ## [MoCH ERP](https://github.com/maciejjankowski/mocherp)
 System wspomagający sprzedaż w platformach multi-ikomers.
