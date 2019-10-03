@@ -3,7 +3,7 @@
 Those projects should take from 1 to 4 weeks.
 If you're looking for something simpler try [[Introductory coding assignments]]
 
-## ** IMPORTANT ** These projects seem big and complicated, **BUT...**
+## Achtung! ** IMPORTANT ** These projects seem big and complicated, **BUT...**
 * You should already know how to code and how to structure your application
 * You will get mentors assistance
 * Most of the stuff is much easier than it seems and has been done before
