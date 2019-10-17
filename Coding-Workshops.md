@@ -7,10 +7,10 @@
 * używamy googla
 * sprawdzamy w dokumentacji
 * Zadajemy pytania kolegom
+* ipython
 
 # Intro
-minimum żargonu, prostszy język, nie mówić rzeczy typu:
-	out of the box, typowanie, bytecode, 
+minimum żargonu, prostszy język
 Kompilator - ...
 Język - ...
 Plik źródłowy - ...
@@ -30,7 +30,10 @@ czasowniki, rzeczowniki -> bloki
 * pisanie luźnych wyrażeń na tablicy
 * podkreślanie rzeczowników, czasowników i przymiotników
 * dopisywanie podkreśleń _, tworzenie nazw funkcji zlepiając wyrazy lub od razu tłumacząc  na angielskie
+* zapisać kod funkcji main używając polskich nazw
 // tablica - używać czarnego, niebieskiego, czerwonego. Zielony tylko do komentarzy
+
+# kahoot - basic
 
 # live coding -> sala mówi co robić
 * zadania 
