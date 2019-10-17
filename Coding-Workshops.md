@@ -33,7 +33,8 @@ czasowniki, rzeczowniki -> bloki
 // tablica - używać czarnego, niebieskiego, czerwonego. Zielony tylko do komentarzy
 
 # live coding -> sala mówi co robić
-* zadanie: Klub krótkich imion
-
+* zadania 
+  * Klub krótkich imion
+  * impreza cioci Basi
 
 jakaś tablica wirtualna / score board do robienia zadań (np. wyzwań z odpowiedzią do uzyskania), śledzenia postępów grupy, etc.
