@@ -16,6 +16,9 @@ System wspomagający sprzedaż w platformach multi-ikomers.
 * panel dostawcy: pobieranie zamówień do wykonania
 * panel klienta: podgląd statusu zamówienia
 
+## Livechat alternative
+You notice those tiny chat windows where you can speak to an agent popping up when you visit some pages, right? You can build it and it's not that hard!
+
 ## [Freelance gig scraper and bargain hunter](https://github.com/maciejjankowski/giga-hunter)
 Aplikacja do pobierania danych z internetów, która monitoruje serwisy dla freelancerów w poszukiwaniu ciekawych ofert
 * możliwość zapisywania ofert z różnych serwisów
