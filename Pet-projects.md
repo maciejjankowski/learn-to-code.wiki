@@ -13,6 +13,7 @@ If you're looking for something simpler try [[Introductory coding assignments]]
 System wspomagający sprzedaż w platformach multi-ikomers.
 * integracja z allegro, etsy, shoplo - o bsługa zamówień w jednym miejscu
 * mailowanie o statusach zamówień
+* integracja z serwisami kurierskimi
 * panel dostawcy: pobieranie zamówień do wykonania
 * panel klienta: podgląd statusu zamówienia
 
