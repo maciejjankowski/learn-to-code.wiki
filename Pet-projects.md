@@ -39,16 +39,16 @@ Create a weekly menu, which can be embeded on the website. Extra features: sms n
 ## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard)
 Github integration showing progress in selected repositories. Upcoming calendar events and reading leaderboard from google spreadsheet.
 
-## Project2: [Retro tool](https://github.com/maciejjankowski/retro-tool)
+## [Retro tool](https://github.com/maciejjankowski/retro-tool)
 Easly collect and track your retro findings. Review past retros and track your progress
 
-## Project3: [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
+## [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
 
-## Project4: [Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
+## [Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
 Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
-## Project 5: [Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
+## [Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
 Play two youtube videos side by side and mix their volume with a slider.
 
 ## [Game of life on launchpad](https://github.com/maciejjankowski/game-of-life-novation-launchpad)
