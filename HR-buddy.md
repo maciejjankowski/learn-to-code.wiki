@@ -1,3 +1,6 @@
+# Klon serwisu: https://www.hrlink.pl/funkcje
+
+## Założenie podobnego projektu z rynku:
 Założenia 1 etapu i zawartość strony:
 - pełna responsywność i wygoda aplikowania życiorysami poprzez urządzenia desktopowe i mobilne,
 - kilka podstron z grafikami i częścią główną (oferty pracy),
