@@ -1,15 +1,17 @@
-#Before you write your first line of code
-## [[Learn to break down problems]] into small, managable chunks
+# Before you write your first line of code
+## [[Learn to break down problems]] into small, manageable chunks
 ## Structure your solution with [[flowcharts]]
 ## Describe communication protocols using [swimlane diagrams](https://swimlanes.io/)
 
-# Learn a bit about [[Python syntax]]
+## Learn a bit about [[Python syntax]]
 
-# [[Write some code]]
+## [[Write some code]]
 
-# [[Introductory coding assignments]]
+Read a bit about [Programming-Idioms.org](https://www.programming-idioms.org/cheatsheet/Python)
 
-# On-site Training Session Structure
+## [[Introductory coding assignments]]
+
+## On-site Training Session Structure
 * (pre-work)
 * dojo / live coding
 * team work
