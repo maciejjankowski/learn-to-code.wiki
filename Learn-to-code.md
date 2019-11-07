@@ -7,7 +7,7 @@
 
 ## [[Write some code]]
 
-Read a bit about [Programming-Idioms.org](https://www.programming-idioms.org/cheatsheet/Python)
+Read a bit about [Programming Idioms](https://en.wikibooks.org/wiki/Python_Programming/Idioms)
 
 ## [[Introductory coding assignments]]
 
