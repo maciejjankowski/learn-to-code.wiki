@@ -29,21 +29,3 @@ Example output:
 
 If you are looking for more assignments try [Codewars](https://www.codewars.com/)
 
-
-
-## Advanced
-### Project1: Import tasks from google spreadsheet to Trello
-### Overview
-We have a spreadsheet which we need to transfer to trello tasks. Please save us from clicking :)
-### Difficulty & Time involvement
-1/5, 1-2 days. 1 APIs to use. 
-### Tech
-* python
-* http
-* API
-### You will learn
-* how to accesss external API
-* google spreadsheets API
-* trello API
-### User stories
-* I want to be able to convert my spreadsheet to trello tasks. This is one-time job, but we might want to import more such lists in the future
