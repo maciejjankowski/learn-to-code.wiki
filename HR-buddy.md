@@ -36,7 +36,7 @@ http://pracawgrupiedanone.pl/
 * https://taleo.com
 * https://www.traffit.com/pl/
 * https://www.hrlink.pl/funkcje
- 
+* https://tas-creditsuisse.taleo.net/careersection/external_advsearch/moresearch.ftl?lang=en
 
 Extra features:
 * uniwersalny format CV
