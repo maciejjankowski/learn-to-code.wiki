@@ -71,11 +71,6 @@ Tell stories over email - prepare episodes and send them at time intervals to yo
 ## "[Capture the flag](https://github.com/maciejjankowski/lets-play-a-game)"
 Imagine a coding competition where you have to complete quests. This app keeps scores for all participants by checking if their code conforms to requirement.
 
-## [Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
-### Description
-A simplified clone of kahoot quiz. It does not need a fancy editor, because it will be for internal use.
-
-
 ## [Video learning platform](https://github.com/maciejjankowski/video-learning-platform)
 ### Description
 Simple video learning view. List of courses and lessons. Each lesson contains a Video player + piece of code or piece of text to read. 
@@ -107,38 +102,11 @@ Simple video learning view. List of courses and lessons. Each lesson contains a 
 * [Aplikacja do zarządzania dostawcami ](https://oferia.pl/zlecenie/item2021100-aplikacja-do-zarzadzania-dostawcami)
 * [dodanie produktów za pomocą CRM do sklepu na platformie SHOPER ](https://oferia.pl/zlecenie/item2021852-dodanie-produktow-za-pomoca-crm-do-sklepu-na-platformie-shoper)
 # [Stworzenie aplikacji tzw "obiegówka" dla pracownika](https://oferia.pl/zlecenie/item2024812-stworzenie-aplikacji-tzw-obiegowka-dla-pracownika)
-Zlecę wykonanie aplikacji webowej usprawniającej zlecanie czynności przy zatrudnianiu nowego pracownika.
 
-Moduł Administracyjny:
+# In progress
+## [Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
+### Description
+A simplified clone of kahoot quiz. It does not need a fancy editor, because it will be for internal use.
 
-1. Zakładanie użytkowników i nadawanie uprawnień
-2. Dodawanie nowych Usług oraz możliwość definiowania ich parametrów
-3. Przypisywanie Usług do osób za nie odpowiedzialnych
-4. Definiowanie do kogo i z jaką czestotliwością mają być wysyłane powiadomienia
-5. Możliwość definiowania dodatkowych pól przy dodawaniu użytkownika
-6. Definiowanie ról i stanowisk 
 
-Moduł Przydziału uprawnień dla pracownika:
-
-1. Dodanie pracownika
-2. Wybranie zdefiniowanej roli/stanowiska
-3. Uzupełnienie dodatkowych informacji czyli niestandardowych usług i powierzonego mienia
- 
-
-Po przydzieleniu uprawnień do usług - aplikacja ma rozesłać informację odpowiedzialnym za usługę użytkowniką informację o pojawieniu się nowego użytkownika
-
-Dodatkowo ma być możliwość odznaczania co już zostało zrobione -to zmienia np kolor danej usługi na zielony tak aby osoba odpowiedzialna za cały proces mogła podejrzeć na jakim etapie jest zakładanie usług i przydział mienia.
-
-Przykład. 
-Firma posiada takie usługi jak:
--adres mailowy imienny
--ades mailowy typu recepcja
--kod do alarmu
--dostęp do konta firmowego na facebook
--dostęp do programu sprzedażowego Raks ( jako administrator, sprzedawca, magazynier)
--karta dostępu do magazynu
-
- 
-
-I teraz jak pojawia się nowy pracownik nalezy w tworzonej aplikacji podać jego dane osobowe oraz zaznaczyć w systemie z jakich usług będzie korzystał i np jak przyjdzie osoba do pracy jako Recepcionistka to musi mieć dostęp do konta mailowego recepcja, kod do alarmu, ale nie potrzebuje już karty dostępu do magazynu itd.
 
