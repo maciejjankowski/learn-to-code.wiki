@@ -1,4 +1,4 @@
-# Klon serwisu: https://www.hrlink.pl/funkcje
+# Narzędzie do rekrutacji
 
 ## Założenie podobnego projektu z rynku:
 Założenia 1 etapu i zawartość strony:
@@ -30,4 +30,10 @@ Przykłady stron karier, które mogą być częściowo punktem odniesienia jak o
 https://www.metro-services.pl/
 https://kariera.future-processing.pl/
 http://pracawgrupiedanone.pl/
+
+
+## Inspiracje
+* bullhornreach
+* https://www.traffit.com/pl/
+* https://www.hrlink.pl/funkcje
  
