@@ -45,6 +45,8 @@ Easly collect and track your retro findings. Review past retros and track your p
 ## [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
 
+## [Kudos Box](https://github.com/maciejjankowski/kudos-box)
+
 ## [Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
 Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
