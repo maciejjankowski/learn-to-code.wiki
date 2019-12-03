@@ -101,7 +101,7 @@ Simple video learning view. List of courses and lessons. Each lesson contains a 
 * [integracja sklepu internetowego z hurtownią na platformie shoper ](https://oferia.pl/zlecenie/item2024414-integracja-sklepu-internetowego-z-hurtownia-na-platformie-shoper)
 * [Aplikacja do zarządzania dostawcami ](https://oferia.pl/zlecenie/item2021100-aplikacja-do-zarzadzania-dostawcami)
 * [dodanie produktów za pomocą CRM do sklepu na platformie SHOPER ](https://oferia.pl/zlecenie/item2021852-dodanie-produktow-za-pomoca-crm-do-sklepu-na-platformie-shoper)
-# [Stworzenie aplikacji tzw "obiegówka" dla pracownika](https://oferia.pl/zlecenie/item2024812-stworzenie-aplikacji-tzw-obiegowka-dla-pracownika)
+* [Stworzenie aplikacji tzw "obiegówka" dla pracownika](https://oferia.pl/zlecenie/item2024812-stworzenie-aplikacji-tzw-obiegowka-dla-pracownika)
 
 # In progress
 ## [Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
