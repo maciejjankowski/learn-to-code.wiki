@@ -37,3 +37,10 @@ http://pracawgrupiedanone.pl/
 * https://www.traffit.com/pl/
 * https://www.hrlink.pl/funkcje
  
+
+Extra features:
+* uniwersalny format CV
+* aplikuj z HR Buddy (rozszerzenie)
+* VideoCV
+
+Motyw przewodni: "Wypełnij raz - ceń swój czas"
