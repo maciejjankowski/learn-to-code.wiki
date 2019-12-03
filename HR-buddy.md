@@ -33,7 +33,7 @@ http://pracawgrupiedanone.pl/
 
 
 ## Inspiracje
-* bullhornreach
+* https://taleo.com
 * https://www.traffit.com/pl/
 * https://www.hrlink.pl/funkcje
  
