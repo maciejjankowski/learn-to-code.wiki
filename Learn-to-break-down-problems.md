@@ -6,12 +6,13 @@ Say, we want to make a tic-tac-toe game, try explaining this to someone who neve
 
 * How many players?
 * What are the rules?
+* What should happen (and when)?
 * How does the game start?
 * Who wins?
 * What do they do?
 * What do they use?
 
-Let's write this down using simple words:
+Let's write this down using simple words and loose sentences:
 
 ```
 player1
@@ -28,5 +29,6 @@ is it game over?
 same symbol (x, o) in one line
 show the winner
 ```
+It might become useful to underline verbs, nouns, adjectives (so you can later see how they relate to functions and variable)
 
-Once we have those terms written down we can use [[flowcharts]] to build the structure.
+Once we have those terms written down we can use [[flowcharts]] to turn those loose expressions in the structured program.
