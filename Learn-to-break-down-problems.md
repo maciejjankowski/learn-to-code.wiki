@@ -35,9 +35,11 @@ Once we have those terms written down we can use [[flowcharts]] to turn those lo
 
 
 ------------
-
+#### Notes
 // when using whiteboard - use black, blue, red. Green is for comments.
+
 // ask the audience to participate
+
 * assignments 
   * short names club
   * auntie May's New Years' Eve guestlist
