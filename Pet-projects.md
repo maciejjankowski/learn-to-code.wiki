@@ -35,9 +35,6 @@ Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie 
 ## [lunch menu](https://github.com/maciejjankowski/wordpress-lunch-menu)
 Create a weekly menu, which can be embeded on the website. Extra features: sms notification, emails, facebook posting
 
-## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard)
-Github integration showing progress in selected repositories. Upcoming calendar events and reading leaderboard from google spreadsheet.
-
 ## [Retro tool](https://github.com/maciejjankowski/retro-tool)
 Easly collect and track your retro findings. Review past retros and track your progress
 
@@ -90,5 +87,7 @@ Aplikacja do zarządzania procesem rekrutacji dla MSP
 ### Description
 A simplified clone of kahoot quiz. It does not need a fancy editor, because it will be for internal use.
 
+## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard)
+Github integration showing progress in selected repositories. Upcoming calendar events and reading leaderboard from google spreadsheet.
 
 
