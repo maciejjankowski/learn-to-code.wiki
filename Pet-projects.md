@@ -29,9 +29,6 @@ Aplikacja do pobierania danych z internetów, która monitoruje serwisy dla free
 * obsługa facebook groups
 * serwisy: oferia, olx, facebook groups, facebook marketplace
 
-## [[HR buddy]]
-Aplikacja do zarządzania procesem rekrutacji dla MSP
-
 ## [czy zdążę na pociąg](https://github.com/maciejjankowski/czy-zdaze-na-pociag)
 Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu z biletu np. z maila albo z wpisanej stacji. Powiadomienia SMS albo push notifications
 
@@ -82,32 +79,13 @@ Simple video learning view. List of courses and lessons. Each lesson contains a 
 # Even more:
 
 # [pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
-* [hr tool](https://www.hrlink.pl/funkcje)
-* [Program do wyszukiwania produktów w maketplacach ](https://oferia.pl/zlecenie/item2012510-program-do-wyszukiwania-produktow-w-maketplacach)
-* [Zlecenie wykonania frontendu, Angular 8, typescript oraz PrimeNg 8 ](https://oferia.pl/zlecenie/item2012046-zlecenie-wykonania-frontendu-angular-8-typescript-oraz-primeng-8)
-* [Poszukujemy firmy do stałej współpracy+pierwsze zlecenie do realizacji ](https://oferia.pl/zlecenie/item2011470-poszukujemy-firmy-do-stalej-wspolpracypierwsze-zlecenie-do-realizacji)
-* [Zlecę wykonanie rozszerzenia google Chrome Extensions w javascript ](https://oferia.pl/zlecenie/item2008970-zlece-wykonanie-rozszerzenia-google-chrome-extensions-w-javascript)
-* [Przebudowa/Napisanie nowego skryptu język PHP ](https://oferia.pl/zlecenie/item2002656-przebudowa-napisanie-nowego-skryptu-jezyk-php)
-* [Program do otwierania i zapisywania plików PDF ](https://oferia.pl/zlecenie/item2002506-program-do-otwierania-i-zapisywania-plikow-pdf)
-* [Prosty CRM do polis ubezpieczeniowych ](https://oferia.pl/zlecenie/item2002158-prosty-crm-do-polis-ubezpieczeniowych)
-* [Wykonanie i wdrożenie dedykowanego CRM ](https://oferia.pl/zlecenie/item2001730-wykonanie-i-wdrozenie-dedykowanego-crm)
-* [Zlecę stworzenie serwisu/systemu - dodawanie znaków wodnych na zdjęcia ](https://oferia.pl/zlecenie/item1999646-zlece-stworzenie-serwisu-systemu-dodawanie-znakow-wodnych-na-zdjecia)
-
-* [Zamiana i odczytanie kolorów kształtów w pliku PDF ](https://oferia.pl/zlecenie/item2025152-zamiana-i-odczytanie-kolorow-ksztaltow-w-pliku-pdf)
-* [Zlecę integrację pliku xml hurtowni ](https://oferia.pl/zlecenie/item2024520-zlece-integracje-pliku-xml-hurtowni)
-* [Zlecę integrację pliku xml z platformą ](https://oferia.pl/zlecenie/item2024574-zlece-integracje-pliku-xml-z-platforma)
-* [Oprogramowanie na CNC - fronty meblowe parametryczne ](https://oferia.pl/zlecenie/item2018138-oprogramowanie-na-cnc-fronty-meblowe-parametryczne)
-* [Stworzenie strony internetowej w języku Ruby - rezerwacje](https://oferia.pl/zlecenie/item2020364-stworzenie-strony-internetowej-w-jezyku-ruby)
-* [Przygotowanie strony firmy biura sprzedaży nieruchomości ](https://oferia.pl/zlecenie/item2020738-przygotowanie-strony-firmy-biura-sprzedazy-nieruchomosci)
-* [konfigurator ](https://oferia.pl/zlecenie/item2023976-konfigurator)
-* [Stworzenie aplikacji działającej w przeglądarce z bazą danych. ](https://oferia.pl/zlecenie/item2024688-stworzenie-aplikacji-dzialajacej-w-przegladarce-z-baza-danych)
-* [Wyświetl "Oferty pracy" + filtrowanie [Wordpress Custom Post Types] ](https://oferia.pl/zlecenie/item2024156-wyswietl-oferty-pracy-filtrowanie-wordpress-custom-post-types)
-* [integracja sklepu internetowego z hurtownią na platformie shoper ](https://oferia.pl/zlecenie/item2024414-integracja-sklepu-internetowego-z-hurtownia-na-platformie-shoper)
-* [Aplikacja do zarządzania dostawcami ](https://oferia.pl/zlecenie/item2021100-aplikacja-do-zarzadzania-dostawcami)
-* [dodanie produktów za pomocą CRM do sklepu na platformie SHOPER ](https://oferia.pl/zlecenie/item2021852-dodanie-produktow-za-pomoca-crm-do-sklepu-na-platformie-shoper)
-* [Stworzenie aplikacji tzw "obiegówka" dla pracownika](https://oferia.pl/zlecenie/item2024812-stworzenie-aplikacji-tzw-obiegowka-dla-pracownika)
+* [[Stworzenie aplikacji tzw "obiegówka" dla pracownika/studenta]]
 
 # In progress
+## [[HR buddy]]
+Aplikacja do zarządzania procesem rekrutacji dla MSP
+
+
 ## [Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
 ### Description
 A simplified clone of kahoot quiz. It does not need a fancy editor, because it will be for internal use.
