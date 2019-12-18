@@ -9,9 +9,11 @@ If you're looking for something simpler try [[Introductory coding assignments]]
 * Most of the stuff is much easier than it seems and has been done before
 * You will find [[Useful pieces]] here
 
+## [uniwersalna platforma produktowa](http://github.com/maciejjankowski/upp)
+
 ## booking com dla sal konferencyjnych 
 
-## [MoCHER P](https://github.com/maciejjankowski/mocherp)
+## [back office ERP](https://github.com/maciejjankowski/mocherp)
 System wspomagający sprzedaż w platformach multi-ikomers.
 * integracja z allegro, etsy, shoplo - o bsługa zamówień w jednym miejscu
 * mailowanie o statusach zamówień
