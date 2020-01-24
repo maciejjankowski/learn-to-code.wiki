@@ -35,23 +35,23 @@ Those 3 are the easy ones:
 ## 🍕 Pizzadreamssoftware.com landing page
 ## 🍕 Sagarmathanepal.pl landing page
 
-## 🍕💸 Web-based synthesizer controller
+## 🍕 Web-based synthesizer controller
 This is an easy one. Control the synthesizer with buttons and sliders. Some CSS and Javascript is needed.
 
-## 🍕💸 Web application for transforming pictures into sounds (crazy and exciting!)
+## 🍕 Web application for transforming pictures into sounds (crazy and exciting!)
 
 # The rest
 ## 🍕[Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
 Habit-forming tool. Enter things you want to do in given intervals and the app will ask you every day to check them off based on your past choices to avoid overwhelming with too many tasks.
-## 🍕💸[Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
+## 🍕💸 [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
 ## 🍕[Retro tool](https://github.com/maciejjankowski/retro-tool)
 Easly collect and track your retro findings. Review past retros and track your progress.
 ## 🍕[Kudos Box](https://github.com/maciejjankowski/kudos-box)
 
-## 🍕💸 booking.com ale dla sal konferencyjnych i warsztatowych (specyficzne kryteria filtrowania)
-## 🍕💸 SMS onboarding tool (a set of web pages sent by SMS or emailed in predefined time) (actually the same project as drip email - see below)
-## 🍕💸[drip email marketing tool](https://github.com/maciejjankowski/drip-email)
+## 🍕💸  booking.com ale dla sal konferencyjnych i warsztatowych (specyficzne kryteria filtrowania)
+## 🍕 SMS onboarding tool (a set of web pages sent by SMS or emailed in predefined time) (actually the same project as drip email - see below)
+## 🍕[drip email marketing tool](https://github.com/maciejjankowski/drip-email)
 ### Difficulty & Time involvement
 5/5, 2 weeks. 1 API to use, extensive architecture required, multiple libraries and components to be used.
 ### Description
@@ -62,10 +62,10 @@ Tell stories over email/SMS - prepare episodes and send them at time intervals t
 ## 🍕[Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
 Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
-## 🍕💸[uniwersalna platforma produktowa](http://github.com/maciejjankowski/upp)
+## 🍕[uniwersalna platforma produktowa](http://github.com/maciejjankowski/upp)
 
-## 🍕💸 Hotel booking system
-## 🍕💸[back office ERP](https://github.com/maciejjankowski/mocherp)
+## 🍕 Hotel booking system
+## 🍕💸 [back office ERP](https://github.com/maciejjankowski/mocherp)
 System wspomagający sprzedaż w platformach multi-ikomers.
 * integracja z allegro, etsy, shoplo - o bsługa zamówień w jednym miejscu
 * mailowanie o statusach zamówień
@@ -74,10 +74,10 @@ System wspomagający sprzedaż w platformach multi-ikomers.
 * panel klienta: podgląd statusu zamówienia
 ## 🍕[lunch menu widget](https://github.com/maciejjankowski/wordpress-lunch-menu)
 Create a weekly menu, which can be embeded on the website. Extra features: sms notification, emails, facebook posting
-## 🍕💸 Boxed lunches delivery management
+## 🍕 Boxed lunches delivery management
 Easy one. You will get support with the calendar module from another team.
 
-## 🍕💸Livechat alternative
+## 🍕 Livechat alternative
 You notice those tiny chat windows where you can speak to an agent popping up when you visit some pages, right? You can build it and it's not that hard!
 
 ## 🍕[Freelance gig scraper and bargain hunter](https://github.com/maciejjankowski/giga-hunter)
