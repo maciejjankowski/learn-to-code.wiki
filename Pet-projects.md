@@ -17,14 +17,13 @@ If you're looking for something simpler try [[Introductory coding assignments]]
 7. Project's github page is in perfect shape: Project description, screenshots, technologies used, setup procedures, project management done on github project tab, knowledge base in the wiki
 8. Scope must be consulted **and aligned with your capabilities** before starting the project
 
-# Pet projects list
-
 Those projects should take from 1 to 4 weeks.
 
 * Projects marked with 🍕 include 1 free pizza on the demo day for every present contributing team member while the project is running
 * Projects marked with 💸 include either profit sharing or a fixed price remuneration, each discussed individually
 
-Those are the easy ones: 
+# Pet projects list (sorted by priority)
+Those 3 are the easy ones: 
 * Select a template from the provided list to pick the best layout
 * chop the HTML file into blocks (components)
 * pick some nice stock photos
@@ -32,19 +31,40 @@ Those are the easy ones:
 * Upload to the server
 * Celebrate with 🍕
 
+## 🍕💸 plywood4retail.com landing page
 ## 🍕 Pizzadreamssoftware.com landing page
 ## 🍕 Sagarmathanepal.pl landing page
-## 🍕💸 plywood4retail.com landing page
+
+## 🍕💸 Web-based synthesizer controller
+This is an easy one. Control the synthesizer with buttons and sliders. Some CSS and Javascript is needed.
+
+## 🍕💸 Web application for transforming pictures into sounds (crazy and exciting!)
 
 # The rest
-## 🍕 online medical survey app - take the survery, make it work on mobile. Generate QR code with the results [example form](http://3gdentist.eu/wp-content/uploads/2015/05/ANKIETA.pdf)
+## 🍕[Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
+Habit-forming tool. Enter things you want to do in given intervals and the app will ask you every day to check them off based on your past choices to avoid overwhelming with too many tasks.
+## 🍕💸[Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
+Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
+## 🍕[Retro tool](https://github.com/maciejjankowski/retro-tool)
+Easly collect and track your retro findings. Review past retros and track your progress.
+## 🍕[Kudos Box](https://github.com/maciejjankowski/kudos-box)
 
+## 🍕💸 booking.com ale dla sal konferencyjnych i warsztatowych (specyficzne kryteria filtrowania)
 ## 🍕💸 SMS onboarding tool (a set of web pages sent by SMS or emailed in predefined time) (actually the same project as drip email - see below)
+## 🍕💸[drip email marketing tool](https://github.com/maciejjankowski/drip-email)
+### Difficulty & Time involvement
+5/5, 2 weeks. 1 API to use, extensive architecture required, multiple libraries and components to be used.
+### Description
+Tell stories over email/SMS - prepare episodes and send them at time intervals to your mailing list.
+
+## 🍕 online medical survey app - make the survey work on mobile and generate QR code with the results (easy) [example form](http://3gdentist.eu/wp-content/uploads/2015/05/ANKIETA.pdf)
+
+## 🍕[Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
+Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
 ## 🍕💸[uniwersalna platforma produktowa](http://github.com/maciejjankowski/upp)
 
-## 🍕💸 booking.com ale dla sal konferencyjnych i warsztatowych
-
+## 🍕💸 Hotel booking system
 ## 🍕💸[back office ERP](https://github.com/maciejjankowski/mocherp)
 System wspomagający sprzedaż w platformach multi-ikomers.
 * integracja z allegro, etsy, shoplo - o bsługa zamówień w jednym miejscu
@@ -52,6 +72,10 @@ System wspomagający sprzedaż w platformach multi-ikomers.
 * integracja z serwisami kurierskimi
 * panel dostawcy: pobieranie zamówień do wykonania
 * panel klienta: podgląd statusu zamówienia
+## 🍕[lunch menu widget](https://github.com/maciejjankowski/wordpress-lunch-menu)
+Create a weekly menu, which can be embeded on the website. Extra features: sms notification, emails, facebook posting
+## 🍕💸 Boxed lunches delivery management
+Easy one. You will get support with the calendar module from another team.
 
 ## 🍕💸Livechat alternative
 You notice those tiny chat windows where you can speak to an agent popping up when you visit some pages, right? You can build it and it's not that hard!
@@ -66,31 +90,9 @@ Aplikacja do pobierania danych z internetów, która monitoruje serwisy dla free
 ## 🍕[czy zdążę na pociąg](https://github.com/maciejjankowski/czy-zdaze-na-pociag)
 Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu z biletu np. z maila albo z wpisanej stacji. Powiadomienia SMS albo push notifications
 
-## 🍕[lunch menu widget](https://github.com/maciejjankowski/wordpress-lunch-menu)
-Create a weekly menu, which can be embeded on the website. Extra features: sms notification, emails, facebook posting
-
-## 🍕[Retro tool](https://github.com/maciejjankowski/retro-tool)
-Easly collect and track your retro findings. Review past retros and track your progress.
-
-## 🍕💸[Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
-Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
-
-## 🍕[Kudos Box](https://github.com/maciejjankowski/kudos-box)
-
-## 🍕[Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
-Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
 ## 🍕[Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
 Play two youtube videos side by side and mix their volume with a slider.
-
-## 🍕[Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
-Habit-forming tool. Enter things you want to do in given intervals and the app will ask you every day to check them off based on your past choices to avoid overwhelming with too many tasks.
-
-## 🍕💸[drip email marketing tool](https://github.com/maciejjankowski/drip-email)
-### Difficulty & Time involvement
-5/5, 2 weeks. 1 API to use, extensive architecture required, multiple libraries and components to be used.
-### Description
-Tell stories over email - prepare episodes and send them at time intervals to your mailing list.
 
 
 ## "[Capture the flag](https://github.com/maciejjankowski/lets-play-a-game)"
