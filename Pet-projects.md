@@ -1,6 +1,4 @@
-# Pet projects list
-
-Those projects should take from 1 to 4 weeks.
+# Pet Projects for Pizza Dreams Software brand
 If you're looking for something simpler try [[Introductory coding assignments]]
 
 ##  IMPORTANT - These projects seem big and complicated, BUT...
@@ -9,11 +7,45 @@ If you're looking for something simpler try [[Introductory coding assignments]]
 * Most of the stuff is much easier than it seems and has been done before
 * You will find [[Useful pieces]] here
 
-## [uniwersalna platforma produktowa](http://github.com/maciejjankowski/upp)
+## REQUIREMENTS
+1. Weekly meetings: Demo with the Product Owner regarding progress and deliverables; with your Project Manager / Scrum Master: Grooming, Planning, Retro
+2. Daily standups - (in person or online, 11:00 the latest)
+3. Cloud hosting: Azure strongly preferred, Heroku or AWS acceptable
+4. Secure: https, security audit done by an experienced developer (will be provided)
+5. Pitch deck - you can explain what are the key benefits of your project and you are ready to showcase your project to the investors (if applicable)
+6. Mockups - before implementing the application you prepare a rough sketch with most of the screens and you have the interaction flow ready
+7. Project's github page is in perfect shape: Project description, screenshots, technologies used, setup procedures, project management done on github project tab, knowledge base in the wiki
+8. Scope must be consulted **and aligned with your capabilities** before starting the project
 
-## booking com dla sal konferencyjnych 
+# Pet projects list
 
-## [back office ERP](https://github.com/maciejjankowski/mocherp)
+Those projects should take from 1 to 4 weeks.
+
+* Projects marked with 🍕 include 1 free pizza on the demo day for every present contributing team member while the project is running
+* Projects marked with 💸 include either profit sharing or a fixed price remuneration, each discussed individually
+
+Those are the easy ones: 
+* Select a template from the provided list to pick the best layout
+* chop the HTML file into blocks (components)
+* pick some nice stock photos
+* create a simple CMS to enter texts or use static site generator: [gatsby](https://www.gatsbyjs.org/), [jekyll](https://jekyllrb.com/) or [hugo](https://gohugo.io/)
+* Upload to the server
+* Celebrate with 🍕
+
+## 🍕 Pizzadreamssoftware.com landing page
+## 🍕 Sagarmathanepal.pl landing page
+## 🍕💸 plywood4retail.com landing page
+
+# The rest
+## 🍕 online medical survey app - take the survery, make it work on mobile. Generate QR code with the results [example form](http://3gdentist.eu/wp-content/uploads/2015/05/ANKIETA.pdf)
+
+## 🍕💸 SMS onboarding tool (a set of web pages sent by SMS or emailed in predefined time) (actually the same project as drip email - see below)
+
+## 🍕💸[uniwersalna platforma produktowa](http://github.com/maciejjankowski/upp)
+
+## 🍕💸 booking.com ale dla sal konferencyjnych i warsztatowych
+
+## 🍕💸[back office ERP](https://github.com/maciejjankowski/mocherp)
 System wspomagający sprzedaż w platformach multi-ikomers.
 * integracja z allegro, etsy, shoplo - o bsługa zamówień w jednym miejscu
 * mailowanie o statusach zamówień
@@ -21,47 +53,40 @@ System wspomagający sprzedaż w platformach multi-ikomers.
 * panel dostawcy: pobieranie zamówień do wykonania
 * panel klienta: podgląd statusu zamówienia
 
-## Livechat alternative
+## 🍕💸Livechat alternative
 You notice those tiny chat windows where you can speak to an agent popping up when you visit some pages, right? You can build it and it's not that hard!
 
-## [Freelance gig scraper and bargain hunter](https://github.com/maciejjankowski/giga-hunter)
+## 🍕[Freelance gig scraper and bargain hunter](https://github.com/maciejjankowski/giga-hunter)
 Aplikacja do pobierania danych z internetów, która monitoruje serwisy dla freelancerów w poszukiwaniu ciekawych ofert
 * możliwość zapisywania ofert z różnych serwisów
 * możliwość konfigurowania nowych serwisów do pobierania danych
 * obsługa facebook groups
 * serwisy: oferia, olx, facebook groups, facebook marketplace
 
-## [czy zdążę na pociąg](https://github.com/maciejjankowski/czy-zdaze-na-pociag)
+## 🍕[czy zdążę na pociąg](https://github.com/maciejjankowski/czy-zdaze-na-pociag)
 Sprawdzanie pozycji i dojazdu z googlemaps. Odświeżanie strony. Rozpoznawanie pociągu z biletu np. z maila albo z wpisanej stacji. Powiadomienia SMS albo push notifications
 
-## [lunch menu](https://github.com/maciejjankowski/wordpress-lunch-menu)
+## 🍕[lunch menu widget](https://github.com/maciejjankowski/wordpress-lunch-menu)
 Create a weekly menu, which can be embeded on the website. Extra features: sms notification, emails, facebook posting
 
-## [Retro tool](https://github.com/maciejjankowski/retro-tool)
-Easly collect and track your retro findings. Review past retros and track your progress
+## 🍕[Retro tool](https://github.com/maciejjankowski/retro-tool)
+Easly collect and track your retro findings. Review past retros and track your progress.
 
-## [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
+## 🍕💸[Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
 
-## [Kudos Box](https://github.com/maciejjankowski/kudos-box)
+## 🍕[Kudos Box](https://github.com/maciejjankowski/kudos-box)
 
-## [Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
+## 🍕[Focus day companion](https://github.com/maciejjankowski/focus-day-companion)
 Suggest meeting topics, vote on interesting topics and arrange them in a daily agenda for two or more rooms.
 
-## [Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
+## 🍕[Youtube DJ](https://github.com/maciejjankowski/youtube-dj)
 Play two youtube videos side by side and mix their volume with a slider.
 
-## [Game of life on launchpad](https://github.com/maciejjankowski/game-of-life-novation-launchpad)
-Classic Game of Life displayed on a launchpad.
-### Difficulty & Time involvement
-1/5, 2-3 days, depending on previous knowledge.
-* implement game of life using launchpad as display device
-* design the architecture for view interchangability, i.e. if we decide to switch the display device
-
-## [Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
+## 🍕[Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
 Habit-forming tool. Enter things you want to do in given intervals and the app will ask you every day to check them off based on your past choices to avoid overwhelming with too many tasks.
 
-## [drip email marketing tool](https://github.com/maciejjankowski/drip-email)
+## 🍕💸[drip email marketing tool](https://github.com/maciejjankowski/drip-email)
 ### Difficulty & Time involvement
 5/5, 2 weeks. 1 API to use, extensive architecture required, multiple libraries and components to be used.
 ### Description
@@ -71,25 +96,21 @@ Tell stories over email - prepare episodes and send them at time intervals to yo
 ## "[Capture the flag](https://github.com/maciejjankowski/lets-play-a-game)"
 Imagine a coding competition where you have to complete quests. This app keeps scores for all participants by checking if their code conforms to requirement.
 
-## [Video learning platform](https://github.com/maciejjankowski/video-learning-platform)
+## 🍕[Video learning platform](https://github.com/maciejjankowski/video-learning-platform)
 ### Description
 Simple video learning view. List of courses and lessons. Each lesson contains a Video player + piece of code or piece of text to read. 
 
-# Even more:
-
-# [pet projects](https://github.com/maciejjankowski/learn-to-code/wiki/Pet-projects)
-* [[Stworzenie aplikacji tzw "obiegówka" dla pracownika/studenta]]
 
 # In progress
-## [[HR buddy]]
+## 🍕💸[[HR buddy]] [repo](https://github.com/kMatejak/hr-buddy)
 Aplikacja do zarządzania procesem rekrutacji dla MSP
 
 
-## [Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
+## 🍕[Simple online quiz](https://github.com/maciejjankowski/simple-online-quiz)
 ### Description
 A simplified clone of kahoot quiz. It does not need a fancy editor, because it will be for internal use.
 
-## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard)
+## [codecool coding dashboard](https://github.com/maciejjankowski/cc-dashboard) [backend repo](https://github.com/magg666/dashboard-django) [frontend repo](https://github.com/magg666/dashboard-react)
 Github integration showing progress in selected repositories. Upcoming calendar events and reading leaderboard from google spreadsheet.
 
 
