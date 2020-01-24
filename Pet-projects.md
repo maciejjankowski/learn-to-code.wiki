@@ -1,4 +1,4 @@
-# Pet Projects for Pizza Dreams Software brand
+# Projects for Pizza Dreams Software House 
 If you're looking for something simpler try [[Introductory coding assignments]]
 
 ##  IMPORTANT - These projects seem big and complicated, BUT...
