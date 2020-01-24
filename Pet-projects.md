@@ -41,7 +41,7 @@ This is an easy one. Control the synthesizer with buttons and sliders. Some CSS 
 ## 🍕 Web application for transforming pictures into sounds (crazy and exciting!)
 
 # The rest
-## 🍕[Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
+## 🍕💸 [Recurring Checklist](https://github.com/maciejjankowski/recurring-checklist)
 Habit-forming tool. Enter things you want to do in given intervals and the app will ask you every day to check them off based on your past choices to avoid overwhelming with too many tasks.
 ## 🍕💸 [Service planner with sms notifications](https://github.com/maciejjankowski/service-planner)
 Essentially - notifications for google calendar - it can send emails and sms to people specified in the calendar events
