@@ -16,6 +16,7 @@ If you're looking for something simpler try [[Introductory coding assignments]]
 6. Mockups - before implementing the application you prepare a rough sketch with most of the screens and you have the interaction flow ready (tools and training will be provided)
 7. Project's github page is in perfect shape: Project description, screenshots, technologies used, setup procedures, project management done on github project tab, knowledge base in the wiki
 8. Scope must be consulted **and aligned with your capabilities** before starting the project
+9. Bear in mind that your project might be taken over by another team, keep your code tidy and keep the documentation up to date. 
 
 Those projects should take from 1 to 4 weeks.
 
