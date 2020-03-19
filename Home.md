@@ -7,3 +7,5 @@ Later check [[Introductory coding assignments]]
 and move to [[Pet projects]]
 
 ## [[Javascript]]
+
+## [[Interview questions]]
