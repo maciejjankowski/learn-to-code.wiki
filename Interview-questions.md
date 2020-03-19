@@ -1,3 +1,5 @@
+# Java, general questions
+
 * Differences between array and list (don't mix up array and ArrayList)
 * What is the difference between '==' and '.equals()'? - (the other way around)
 * Implement an .equals() method for a Student class
@@ -43,4 +45,8 @@
 * What is recursion?
 * Fibonacci recursive implementation
 
+
+## Javascript
 https://github.com/maciejjankowski/2018/wiki/Preparing-for-JavaScript-interview-questions
+
+## [[Python]]
