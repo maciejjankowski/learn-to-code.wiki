@@ -2,6 +2,7 @@
 ## [[Learn to break down problems]] into small, manageable chunks
 ## Structure your solution with [[flowcharts]]
 ## Describe communication protocols using [swimlane diagrams](https://swimlanes.io/)
+## [Diagram tool for many types of diagrams](https://www.diagram.codes/)
 
 ## Learn a bit about [[Python syntax]]
 

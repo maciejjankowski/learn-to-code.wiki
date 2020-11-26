@@ -1,4 +1,4 @@
-# Klon serwisu: https://www.hrlink.pl/funkcje
+# Narzędzie do rekrutacji
 
 ## Założenie podobnego projektu z rynku:
 Założenia 1 etapu i zawartość strony:
@@ -30,4 +30,17 @@ Przykłady stron karier, które mogą być częściowo punktem odniesienia jak o
 https://www.metro-services.pl/
 https://kariera.future-processing.pl/
 http://pracawgrupiedanone.pl/
- 
+
+
+## Inspiracje
+* https://taleo.com
+* https://www.traffit.com/pl/
+* https://www.hrlink.pl/funkcje
+* https://tas-creditsuisse.taleo.net/careersection/external_advsearch/moresearch.ftl?lang=en
+
+Extra features:
+* uniwersalny format CV
+* aplikuj z HR Buddy (rozszerzenie)
+* VideoCV
+
+Motyw przewodni: "Wypełnij raz - ceń swój czas"
