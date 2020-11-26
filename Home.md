@@ -1,6 +1,10 @@
 #
 
-[[Week 1]]
+x. [[Week 1]]
+x. [[Week 2]]
+x. [[Week 3]]
+x. [[Week 4]]
+x. [[Week 5]]
 
 # Why learn to code? Why python?
 
