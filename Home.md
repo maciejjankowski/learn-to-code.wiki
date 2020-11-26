@@ -1,6 +1,6 @@
 #
 
-[[week/Week 1]]
+[[Week 1]]
 
 # Why learn to code? Why python?
 
