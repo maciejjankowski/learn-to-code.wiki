@@ -18,3 +18,5 @@ and move to [[Pet projects]]
 ## [[Javascript]]
 
 ## [[Interview questions]]
+
+## [[Jumpstart]] 1hr compressed intro
