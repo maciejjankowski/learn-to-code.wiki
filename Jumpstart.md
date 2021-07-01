@@ -1,8 +1,9 @@
 Zaciekawiło Cię programowanie i chcesz zacząć, albo sprawdzasz czy to dla Ciebie i czy się odnajdziesz? Super. Zacznij szybką ścieżkę:
+
 0. Zobacz, że to dość proste, jak obrazy Rothko: https://youtu.be/0QsBU-oxQWs
-1. Zainstaluj processing 
+1. Zainstaluj [Processing](https://processing.org)
 2. Obejrzyj wprowadzenie https://youtu.be/Y0PpRDHnu5g
-3. Ściągnij odhaczankę tematów
+3. Ściągnij odhaczankę tematów 
 4. Ćwicz przynajmniej 2x w tygodniu:
   * sololearn
   * codewars
