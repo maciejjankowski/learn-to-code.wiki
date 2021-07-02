@@ -3,17 +3,16 @@ Zaciekawiło Cię programowanie i chcesz zacząć, albo sprawdzasz czy to dla Ci
 0. Zobacz, że to dość proste, jak obrazy Rothko: https://youtu.be/0QsBU-oxQWs
 1. Zainstaluj [Processing](https://processing.org)
 2. Obejrzyj wprowadzenie https://youtu.be/Y0PpRDHnu5g
-3. Ściągnij odhaczankę tematów 
 4. Ćwicz przynajmniej 2x w tygodniu:
-  * sololearn
-  * codewars
+  * sololearn.com
+  * kata [codewars](https://github.com/maciejjankowski/learn-to-code/blob/master/basics/13.katas.md)
 5. Rób projekty [[TODO]]
 
-
-1. [Repl.it](https://repl.it) - 
-2. [Github.com](https://github.com/) 
-3. [Processing](https://processing.org) 
-3. https://docs.python.org/3/
-4. https://docs.python.org/3/tutorial/introduction.html
-4. https://docs.python.org/3/library/functions.html
+Przydatne linki 
+1. [Repl.it](https://repl.it) - narzędzie do odpalania kodu pythona w przeglądarce 
+2. [Github.com](https://github.com/) tutaj będziesz trzymać swoje projekty
+3. [Processing](https://processing.org) nauczysz się rysować za pomocą kodu 
+3. https://docs.python.org/3/ dokumentacja języka python
+4. https://docs.python.org/3/tutorial/introduction.html wstęp do programowania 
+4. https://docs.python.org/3/library/functions.html wbudowane funkcje w Pythonie 
 
