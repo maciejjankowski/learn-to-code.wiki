@@ -7,7 +7,7 @@ Zaciekawiło Cię programowanie i chcesz zacząć, albo sprawdzasz czy to dla Ci
 4. Ćwicz przynajmniej 2x w tygodniu:
   * sololearn.com
   * kata [codewars](https://github.com/maciejjankowski/learn-to-code/blob/master/basics/13.katas.md)
-5. Rób projekty [[TODO]]
+5. [Rób projekty - Zestaw 1](https://github.com/maciejjankowski/learn-to-code/wiki/Introductory-coding-assignments)
 
 Przydatne linki 
 1. [Repl.it](https://repl.it) - narzędzie do odpalania kodu pythona w przeglądarce 
