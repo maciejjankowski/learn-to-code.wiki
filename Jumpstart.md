@@ -3,6 +3,7 @@ Zaciekawiło Cię programowanie i chcesz zacząć, albo sprawdzasz czy to dla Ci
 0. Zobacz, że to dość proste, jak obrazy Rothko: https://youtu.be/0QsBU-oxQWs
 1. Zainstaluj [Processing](https://processing.org)
 2. Obejrzyj wprowadzenie https://youtu.be/Y0PpRDHnu5g
+3. Zacznij kodować: https://github.com/maciejjankowski/learn-to-code/tree/master/basics
 4. Ćwicz przynajmniej 2x w tygodniu:
   * sololearn.com
   * kata [codewars](https://github.com/maciejjankowski/learn-to-code/blob/master/basics/13.katas.md)
